@@ -1,0 +1,173 @@
+# Static validation — v1.0.0
+
+PASS: 161/161 static checks. Unity runtime: NOT RUN.
+
+Checks cover file integrity, asset metadata, required release references, PNG decoding, C# lexical delimiters and an independent 0.2-unit grid model of map free-space connectivity. These checks do not compile C#, import sprites, test physics, run game sessions or produce a Windows build.
+
+Runtime C# files: 16; Editor helper files: 1; required runtime PNGs: 27; GUIDs: 77.
+
+Preserved legacy lab scene/prefabs contain pre-existing package-style GUID references not present in the Assets tree. They were not changed and are not enabled in the release build; their package resolution must be checked in Unity if needed.
+
+## Check results
+
+- PASS — Baseline archive CRC
+- PASS — Original lab scene preserved
+- PASS — Package manifest and lock unchanged
+- PASS — All 13 character sprites replaced or newly created
+- PASS — Original temple floor preserved
+- PASS — Forest and frost floor redrawn
+- PASS — GUID syntax: Assets/Sprites.meta
+- PASS — GUID syntax: Assets/Prefabs.meta
+- PASS — GUID syntax: Assets/InputSystem_Actions.inputactions.meta
+- PASS — GUID syntax: Assets/Materials.meta
+- PASS — GUID syntax: Assets/VFX.meta
+- PASS — GUID syntax: Assets/Scripts.meta
+- PASS — GUID syntax: Assets/Resources.meta
+- PASS — GUID syntax: Assets/Editor.meta
+- PASS — GUID syntax: Assets/Sounds.meta
+- PASS — GUID syntax: Assets/Scenes.meta
+- PASS — GUID syntax: Assets/Sprites/Environment.meta
+- PASS — GUID syntax: Assets/Sprites/UI.meta
+- PASS — GUID syntax: Assets/Sprites/Enemies.meta
+- PASS — GUID syntax: Assets/Sprites/Player.meta
+- PASS — GUID syntax: Assets/Sprites/Projectiles.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt.meta
+- PASS — GUID syntax: Assets/Prefabs/TriangleDemo.prefab.meta
+- PASS — GUID syntax: Assets/Prefabs/AmberExplosion.prefab.meta
+- PASS — GUID syntax: Assets/Prefabs/Projectile.prefab.meta
+- PASS — GUID syntax: Assets/Prefabs/SquareDemo.prefab.meta
+- PASS — GUID syntax: Assets/Prefabs/CirlceDemo.prefab.meta
+- PASS — GUID syntax: Assets/Prefabs/Enemy.prefab.meta
+- PASS — GUID syntax: Assets/VFX/AmberExplosion.png.meta
+- PASS — GUID syntax: Assets/Editor/HiveReleaseTools.cs.meta
+- PASS — GUID syntax: Assets/Scenes/Loading.unity.meta
+- PASS — GUID syntax: Assets/Scenes/MainGame.unity.meta
+- PASS — GUID syntax: Assets/Scenes/SampleScene.unity.meta
+- PASS — GUID syntax: Assets/Scenes/Lab01_Sandbox.unity.meta
+- PASS — GUID syntax: Assets/Scripts/HiveClass.cs.meta
+- PASS — GUID syntax: Assets/Scripts/Projectile.cs.meta
+- PASS — GUID syntax: Assets/Scripts/UltimateRing.cs.meta
+- PASS — GUID syntax: Assets/Scripts/HiveAudio.cs.meta
+- PASS — GUID syntax: Assets/Scripts/HivePickup.cs.meta
+- PASS — GUID syntax: Assets/Scripts/ExplosionEffect.cs.meta
+- PASS — GUID syntax: Assets/Scripts/HiveLoading.cs.meta
+- PASS — GUID syntax: Assets/Scripts/HiveArena.cs.meta
+- PASS — GUID syntax: Assets/Scripts/HiveEffects.cs.meta
+- PASS — GUID syntax: Assets/Scripts/GameController.cs.meta
+- PASS — GUID syntax: Assets/Scripts/HostileBolt.cs.meta
+- PASS — GUID syntax: Assets/Scripts/EnemyHealth.cs.meta
+- PASS — GUID syntax: Assets/Scripts/PlayerController.cs.meta
+- PASS — GUID syntax: Assets/Scripts/EnemyMovement.cs.meta
+- PASS — GUID syntax: Assets/Scripts/PlayerHealth.cs.meta
+- PASS — GUID syntax: Assets/Scripts/HiveUI.cs.meta
+- PASS — GUID syntax: Assets/Materials/StoneMaterial.mat.meta
+- PASS — GUID syntax: Assets/Materials/GroundMaterial.mat.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/CorruptedGuardian.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/MagicOrb.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/Caster.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/Forest.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/Beetle.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/GuardianAlt.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/Frost.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/ArcanistAlt.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/Sentinel.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/ForestRock.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/Rune.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/IcePatch.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/Poison.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/EnergySlash.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/HealthPickup.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/Arcanist.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/ShadowAlt.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/Tree.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/Stalker.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/Shadow.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/ThrowingBlade.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/IceWall.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/Guardian.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/Temple.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/King.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/Queen.png.meta
+- PASS — GUID syntax: Assets/Resources/HiveArt/Pillar.png.meta
+- PASS — GUID syntax: Assets/Sprites/Player/Піксельний лицар із золотим мечем.png.meta
+- PASS — GUID syntax: Assets/Sprites/Environment/Бурштинова арена бджолиного герба.png.meta
+- PASS — GUID syntax: Assets/Sprites/Projectiles/AmberBolt.png.meta
+- PASS — GUID syntax: Assets/Sprites/Enemies/- CorruptedGuardian.png.meta
+- PASS — Asset GUID uniqueness (77 unique GUIDs)
+- PASS — All Assets files/folders have metadata
+- PASS — Release scene/prefab GUID refs: Loading.unity
+- PASS — Release local object references: Loading.unity
+- PASS — Release scene/prefab GUID refs: MainGame.unity
+- PASS — Release local object references: MainGame.unity
+- PASS — Release scene/prefab GUID refs: Enemy.prefab
+- PASS — Release local object references: Enemy.prefab
+- PASS — Release scene/prefab GUID refs: Projectile.prefab
+- PASS — Release local object references: Projectile.prefab
+- PASS — Release scene/prefab GUID refs: AmberExplosion.prefab
+- PASS — Release local object references: AmberExplosion.prefab
+- PASS — Build scene GUID: Loading
+- PASS — Build scene GUID: MainGame
+- PASS — Build scene order
+- PASS — Required PNG and single sprite importer: Guardian
+- PASS — Required PNG and single sprite importer: GuardianAlt
+- PASS — Required PNG and single sprite importer: Arcanist
+- PASS — Required PNG and single sprite importer: ArcanistAlt
+- PASS — Required PNG and single sprite importer: Shadow
+- PASS — Required PNG and single sprite importer: ShadowAlt
+- PASS — Required PNG and single sprite importer: CorruptedGuardian
+- PASS — Required PNG and single sprite importer: Stalker
+- PASS — Required PNG and single sprite importer: Beetle
+- PASS — Required PNG and single sprite importer: Caster
+- PASS — Required PNG and single sprite importer: Queen
+- PASS — Required PNG and single sprite importer: Sentinel
+- PASS — Required PNG and single sprite importer: King
+- PASS — Required PNG and single sprite importer: Temple
+- PASS — Required PNG and single sprite importer: Forest
+- PASS — Required PNG and single sprite importer: Frost
+- PASS — Required PNG and single sprite importer: Pillar
+- PASS — Required PNG and single sprite importer: Tree
+- PASS — Required PNG and single sprite importer: ForestRock
+- PASS — Required PNG and single sprite importer: IceWall
+- PASS — Required PNG and single sprite importer: Rune
+- PASS — Required PNG and single sprite importer: Poison
+- PASS — Required PNG and single sprite importer: IcePatch
+- PASS — Required PNG and single sprite importer: EnergySlash
+- PASS — Required PNG and single sprite importer: MagicOrb
+- PASS — Required PNG and single sprite importer: ThrowingBlade
+- PASS — Required PNG and single sprite importer: HealthPickup
+- PASS — C# lexical delimiters: HiveReleaseTools.cs
+- PASS — C# lexical delimiters: Projectile.cs
+- PASS — C# lexical delimiters: PlayerHealth.cs
+- PASS — C# lexical delimiters: HivePickup.cs
+- PASS — C# lexical delimiters: HostileBolt.cs
+- PASS — C# lexical delimiters: UltimateRing.cs
+- PASS — C# lexical delimiters: ExplosionEffect.cs
+- PASS — C# lexical delimiters: PlayerController.cs
+- PASS — C# lexical delimiters: EnemyHealth.cs
+- PASS — C# lexical delimiters: EnemyMovement.cs
+- PASS — C# lexical delimiters: HiveClass.cs
+- PASS — C# lexical delimiters: HiveLoading.cs
+- PASS — C# lexical delimiters: HiveEffects.cs
+- PASS — C# lexical delimiters: HiveUI.cs
+- PASS — C# lexical delimiters: HiveArena.cs
+- PASS — C# lexical delimiters: HiveAudio.cs
+- PASS — C# lexical delimiters: GameController.cs
+- PASS — Three distinct obstacle layouts
+- PASS — Map obstacle count 0 ([(-4.2, 1.25, 1.05, 1.45), (4.2, -1.25, 1.05, 1.45)])
+- PASS — Map 0 center free r=0.45
+- PASS — Map 0 sampled free-space connectivity r=0.45 (2485/2485 grid cells)
+- PASS — Map 0 center free r=0.68
+- PASS — Map 0 sampled free-space connectivity r=0.68 (2337/2337 grid cells)
+- PASS — Map obstacle count 1 ([(-3.8, 1.35, 1.45, 1.65), (3.8, 1.35, 1.45, 1.65), (0.0, -2.1, 1.65, 0.85)])
+- PASS — Map 1 center free r=0.45
+- PASS — Map 1 sampled free-space connectivity r=0.45 (2311/2311 grid cells)
+- PASS — Map 1 center free r=0.68
+- PASS — Map 1 sampled free-space connectivity r=0.68 (2071/2071 grid cells)
+- PASS — Map obstacle count 2 ([(-3.2, -0.5, 0.95, 2.4), (3.2, 0.5, 0.95, 2.4)])
+- PASS — Map 2 center free r=0.45
+- PASS — Map 2 sampled free-space connectivity r=0.45 (2413/2413 grid cells)
+- PASS — Map 2 center free r=0.68
+- PASS — Map 2 sampled free-space connectivity r=0.68 (2305/2305 grid cells)
+- PASS — No editor cache folders
+- PASS — Version 1.0.0
+- PASS — Editor version preserved
